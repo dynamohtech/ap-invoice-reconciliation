@@ -1,32 +1,33 @@
 /* ---------------------------------------------------------------
    Design tokens
    Grounded in the task: a reconciliation tool, not a marketing app.
-   Dark ledger-ink base, one muted teal accent for interaction,
-   and three semantic colors (green/amber/red) reserved ONLY for
-   match status — never reused decoratively.
+   Light, paper-like base with ink text, one muted teal accent for
+   interaction, and three semantic colors (green/amber/red) reserved
+   ONLY for match status, never reused decoratively. Text colors are
+   chosen to keep at least 4.5:1 contrast on every surface.
    ----------------------------------------------------------------*/
 :root {
-  --bg: #10141c;
-  --surface: #171d29;
-  --surface-raised: #1e2635;
-  --surface-hover: #232c3d;
-  --border: #2a3242;
-  --border-strong: #394258;
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --surface-raised: #eef1f5;
+  --surface-hover: #e8ecf2;
+  --border: #e1e5eb;
+  --border-strong: #c9d0da;
 
-  --text: #edebe3;
-  --text-secondary: #9ba3b4;
-  --text-faint: #6b7488;
+  --text: #1a2130;
+  --text-secondary: #4a5568;
+  --text-faint: #5e6a7c;
 
-  --accent: #4fa8a0;
-  --accent-strong: #6fc9c1;
-  --accent-wash: rgba(79, 168, 160, 0.12);
+  --accent: #27776f;
+  --accent-strong: #1d5f59;
+  --accent-wash: rgba(39, 119, 111, 0.1);
 
-  --match: #4c9a6a;
-  --match-wash: rgba(76, 154, 106, 0.14);
-  --tolerance: #d9a441;
-  --tolerance-wash: rgba(217, 164, 65, 0.14);
-  --mismatch: #d9534f;
-  --mismatch-wash: rgba(217, 83, 79, 0.14);
+  --match: #27724a;
+  --match-wash: rgba(39, 114, 74, 0.12);
+  --tolerance: #8f5d00;
+  --tolerance-wash: rgba(196, 138, 20, 0.16);
+  --mismatch: #bb3326;
+  --mismatch-wash: rgba(187, 51, 38, 0.1);
 
   --paper: #f4f1e9;
   --paper-ink: #2a2620;
@@ -38,7 +39,7 @@
   --radius-sm: 3px;
   --radius-md: 5px;
 
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 * {
@@ -553,7 +554,7 @@ table.data select {
 .doc-viewport {
   height: 560px;
   overflow: hidden;
-  background: #0b0e14;
+  background: #e3e7ed;
   cursor: grab;
   display: flex;
   align-items: center;
@@ -766,10 +767,10 @@ table.data select {
 
 .btn-primary {
   background: var(--match);
-  color: #0d1710;
+  color: #ffffff;
 }
 .btn-primary:hover:not(:disabled) {
-  background: #5cae79;
+  background: #1f5e3c;
 }
 
 .btn-danger {
@@ -823,7 +824,7 @@ table.data select {
 .modal-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(8, 10, 15, 0.6);
+  background: rgba(26, 33, 48, 0.45);
   display: flex;
   align-items: center;
   justify-content: center;
